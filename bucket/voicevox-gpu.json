@@ -1,10 +1,10 @@
 {
-    "version": "0.26.1",
+    "version": "0.26.3",
     "description": "無料で使える中品質なテキスト読み上げソフトウェア、VOICEVOXのエディター",
     "homepage": "https://voicevox.hiroshiba.jp/",
     "license": "LGPL-3.0-only",
-    "url": "https://github.com/VOICEVOX/voicevox/releases/download/0.26.1/voicevox-windows-directml-0.26.1.zip",
-    "hash": "57439158d7281d094d3314ab6f99d920c392e568c8c32c0bd43e68595f8bea3e",
+    "url": "https://github.com/VOICEVOX/voicevox/releases/download/0.26.3/voicevox-windows-directml-0.26.3.zip",
+    "hash": "00e7e7692ec54cabac34ef973b2d8a58fbba93de1c9ac5884bc739c97519edd7",
     "bin": "VOICEVOX.exe",
     "extract_dir": "VOICEVOX",
     "shortcuts": [
